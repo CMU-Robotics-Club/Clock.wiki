@@ -2,8 +2,6 @@ The LEDBar is also known as the clock. It hangs above the electronics bench and 
 
 The clock is secured to the rail across the top shelf bolts. It actually hangs on the two bolts. You need to loosen the nuts a little (don't take them off) and you can lif the clock off the bolts. To access the electronics, remove the red plastic sheet on the front, then pull on the green pcb containing the led matrix. The control electronics should slide out with the board.
 
-The board is powered by a nearby computer power supply. 12V and 5V power is routed to the terminal box inside the grey project box and then out the other side to the ledbar. We currently only use the 5V rail as the ledbar runs both the leds and the control electronics on 5V.
-
 We send commands over rs232. Acceptable commands are the ascii characters. We only support the displayable symbols on the keyboard and do not go beyond 'z'. Newlines clear the screen. There are also escape characters to move the cursor by passing the escape character and then the x position you would like to be, 1 indexed.
 
 There are 96 collumns and 7 rows on the matrix. We utilize the upper 7 bits, leaving the 0th bit for enable/disable (1/0) of the column. The shifting in 96 1's or 0's to enable or disable the column. Then a row is selected. This lights up the row according to the mask that was clocked in along the 0th bit. This is repeated 7 times, 1 for each row as fast as possible. This effectively turns each row on one at a time in fast succession, leading to a persistence of vision effect.
