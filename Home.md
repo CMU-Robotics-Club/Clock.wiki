@@ -1,6 +1,6 @@
 # Hardware
 
-* Some massive array of LED squares(came into Roboclub ownership estimated ~2004)
+* Some massive array of LED squares(came into Roboclub ownership estimated ~2004)(could not find a part number for it)
 
 * Arduino Mega
 
